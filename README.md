@@ -111,6 +111,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0172-factorial-trailing-zeroes) |
@@ -271,6 +272,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0125-valid-palindrome) |
@@ -313,6 +315,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0415-add-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2596-check-knight-tour-configuration](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/2596-check-knight-tour-configuration) |
