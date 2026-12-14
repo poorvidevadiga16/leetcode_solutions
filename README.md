@@ -125,6 +125,7 @@
 | [0002-add-two-numbers](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0044-wildcard-matching) |
 | [0509-fibonacci-number](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
@@ -162,6 +163,7 @@
 | [0005-longest-palindromic-substring](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -273,6 +275,7 @@
 | [0032-longest-valid-parentheses](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0125-valid-palindrome) |
@@ -376,6 +379,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0044-wildcard-matching) |
 | [0409-longest-palindrome](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0680-valid-palindrome-ii) |
 ## Boyer–Moore String-Search Algorithm
