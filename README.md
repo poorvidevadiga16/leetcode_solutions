@@ -16,6 +16,7 @@
 | [0040-combination-sum-ii](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0053-maximum-subarray) |
@@ -164,6 +165,7 @@
 | [0032-longest-valid-parentheses](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -380,6 +382,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0409-longest-palindrome](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/poorvidevadiga16/leetcode_solutions/tree/master/0680-valid-palindrome-ii) |
 ## Boyer–Moore String-Search Algorithm
